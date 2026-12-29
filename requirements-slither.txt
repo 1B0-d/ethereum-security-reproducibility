@@ -1,0 +1,2 @@
+# Keep separate from the behavioral and Mythril environments.
+-r experiments/reentrancy/requirements.lock.txt

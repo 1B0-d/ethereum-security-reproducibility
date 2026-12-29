@@ -1,0 +1,2 @@
+# Mythril's historical dependencies require a separate compatible Python environment.
+-r experiments/reentrancy/requirements-mythril.lock.txt

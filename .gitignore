@@ -15,6 +15,7 @@ next_experiments/all_contracts_v1/toolchain/*
 **/coverage/
 .vscode/
 .DS_Store
+reproduction/
 next_experiments/all_contracts_v1/compile_raw/
 next_experiments/all_contracts_v1/simple_dao_v1/variants/*.patch
 

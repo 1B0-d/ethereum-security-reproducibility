@@ -1,0 +1,3 @@
+# Exact historical behavioral environment, preserved from the recorded run.
+# Install in an isolated environment; availability on the target OS must be qualified.
+-r experiments/reentrancy_behavioral_v1/runs/20261022T134046Z_r1/raw/requirements.txt
